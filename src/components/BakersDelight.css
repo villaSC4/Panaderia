@@ -1,0 +1,55 @@
+.bakers-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    padding: 5rem 2rem;
+    background-color: var(--white-color);
+}
+
+
+.bakers-content {
+    max-width: 400px;
+    text-align: center;
+}
+
+.bakers-title {
+    margin-top: 0;
+    letter-spacing: 2px;
+    font-family: var(--secondary-font);
+    color: var(--main-font-color-dark);
+}
+
+.bakers-description {
+    font-family: var(--body-font);
+    color: var(--body-font-color);
+    line-height: 1.6;
+}
+
+
+.bakers-link {
+    color: var(--secondary-font-color);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-family: var(--main-font);
+    transition: color 0.3s ease;
+}
+
+.bakers-link:hover {
+     color: #cfa056; 
+}
+
+
+.bakers-gallery {
+    display: flex;
+    gap: 10px;
+    width: 350px;
+}
+
+.bakers-img {
+    width: 50%;
+    height: auto;
+    object-fit: cover;
+}

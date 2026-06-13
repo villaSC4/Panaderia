@@ -1,0 +1,102 @@
+.hero-header {
+    background-image: url('/img/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2.5rem 6rem;
+    color: #fff;
+    box-sizing: border-box;
+}
+
+
+.header-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.header-logo {
+    font-size: 2.2rem;
+    font-family: var(--headings-font);
+    font-weight: 400;
+    color: var(--white-color);
+    letter-spacing: 1px;
+}
+
+.header-menu {
+    display: flex;
+    gap: 3rem;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    font-family: var(--main-font);
+}
+
+
+.menu-link {
+    cursor: pointer;
+    color: rgba(255, 255, 255, 0.6);
+    transition: color 0.3s ease;
+}
+
+.menu-link.active {
+    color: #ffffff;
+}
+
+.menu-link:hover {
+    color: #ffffff !important;
+}
+
+
+.hero-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    flex-grow: 1;
+    gap: 2rem;
+    max-width: 600px;
+    padding-bottom: 4rem;
+}
+
+.hero-title {
+    color: var(--white-color);
+    font-size: 3.6rem;
+    letter-spacing: 4px;
+    margin: 0;
+    font-weight: 300;
+    font-family: var(--body-font);
+    line-height: 1.25;
+    text-align: left;
+}
+
+
+.hero-button {
+    background-color: var(--secondary-font-color);
+    border: none;
+    padding: 0.9rem 2.2rem;
+    color: var(--white-color);
+    cursor: pointer;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-family: var(--main-font);
+    text-transform: uppercase;
+    box-shadow: none;
+    transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+
+.header-spacer {
+     height: 0px;
+}

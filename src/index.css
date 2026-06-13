@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin&family=Herr+Von+Muellerhoff&family=Poiret+One&family=Source+Sans+Pro:wght@700&display=swap');
+
+:root {
+	--main-font: 'Source Sans Pro', sans-serif;
+	--secondary-font: 'Poiret One', cursive;
+	--body-font: 'Cabin', sans-serif;
+	--headings-font: 'Herr Von Muellerhoff', cursive;
+	--main-font-color-dark: #252525;
+	--secondary-font-color: #e1b164;
+	--body-font-color: #515151;
+	--white-color: #fff;
+	--dark-bg: #121212;
+}
+
+
+body {
+  margin: 0;
+  font-family: var(--body-font);
+  color: var(--body-font-color);
+}
+
+h1, h2, h3 {
+  font-family: var(--secondary-font);
+  color: var(--main-font-color-dark);
+}
+
+.cursive-text {
+  font-family: var(--headings-font);
+  color: var(--secondary-font-color);
+  font-size: 3.5rem;
+  margin: 0;
+}
+
+
+.reviews-section {
+  background-color: var(--dark-bg);
+  color: var(--white-color);
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.reviews-section h2 {
+  color: var(--white-color);
+  font-family: var(--main-font);
+  letter-spacing: 2px;
+  margin-bottom: 2rem;
+}
+
+.reviews-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  width: 250px;
+}
+
+.review-form input, .review-form textarea {
+  padding: 0.6rem;
+  font-family: var(--body-font);
+  border: 1px solid #fff;
+}
+
+.review-form button {
+  background-color: var(--white-color);
+  color: var(--dark-bg);
+  border: none;
+  padding: 0.6rem;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: var(--main-font);
+  transition: background 0.3s;
+}
+
+.review-form button:hover {
+  background-color: var(--secondary-font-color);
+}
+
+
+.review-card {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 4px;
+  padding: 1rem;
+  width: 280px;
+  position: relative;
+  text-align: left;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.stars {
+  color: var(--secondary-font-color);
+  margin-bottom: 0.5rem;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  color: #ff4d4d;
+}
+
+.review-author {
+  text-align: right;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 1rem;
+}
